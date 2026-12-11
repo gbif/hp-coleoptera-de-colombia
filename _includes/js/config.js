@@ -17,22 +17,10 @@ var siteConfig = {
       "id": "occurrenceKey"
     },
     {
-      "id": "collectionSearch"
-    },
-    {
-      "id": "collectionKey"
-    },
-    {
       "id": "datasetSearch"
     },
     {
       "id": "datasetKey"
-    },
-    {
-      "id": "institutionSearch"
-    },
-    {
-      "id": "institutionKey"
     },
     {
       "id": "literatureSearch"
@@ -43,8 +31,6 @@ var siteConfig = {
     // TODO: you should remove types you do not want to use
     "OCCURRENCE",
     "DATASET",
-    "COLLECTION",
-    "INSTITUTION",
     "LITERATURE"
   ],
   "dataHeader": {
@@ -98,12 +84,10 @@ var siteConfig = {
       "type": "in",
       "key": "publishingOrg",
       "values": [
-        "760d5f24-4c04-40da-9646-1b2c935da502",
-        "2e7df380-8356-4533-bcb3-5459e23c794e",
-        "8e1a97a0-3ca8-11d9-8439-b8a03c50a862"
+        "2c39be5c-c11e-46d0-bcb4-552f2072d19f"
       ]
     },
-    "highlightedFilters": [
+    /*"highlightedFilters": [
       "taxonKey",
       "verbatimScientificName",
       "institutionKey",
@@ -130,19 +114,19 @@ var siteConfig = {
       "year",
       "recordedBy",
       "identifiedBy"
-    ],
+    ],*/
     "tabs": [
       "table",
       "gallery",
       "map",
-      "clusters",
+      // "clusters",
       "dashboard",
       "download"
     ],
     "mapSettings": {
-      "lat": 52,
-      "lng": 12,
-      "zoom": 4.911544076366507
+      "lat": 10.025162,
+      "lng": -74.228023,
+      "zoom": 7.9662
     }
   },
   "collectionSearch": {
