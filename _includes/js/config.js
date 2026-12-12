@@ -155,7 +155,12 @@ var siteConfig = {
     scope: {
       // TODO: you should add a scope here if you need search to be limited to a subset
       // search filters have the format {field: [values]}
-      type: ['OCCURRENCE', 'CHECKLIST']
+      type: ['OCCURRENCE', 'CHECKLIST'],
+      "key": "publishingOrganizationKey",
+      "values": [
+        "2c39be5c-c11e-46d0-bcb4-552f2072d19f"
+      ]
+      
     },
   },
   "publisherSearch": {},
@@ -166,9 +171,7 @@ var siteConfig = {
       "type": "in",
       "key": "publishingOrganizationKey",
       "values": [
-        "760d5f24-4c04-40da-9646-1b2c935da502",
-        "2e7df380-8356-4533-bcb3-5459e23c794e",
-        "8e1a97a0-3ca8-11d9-8439-b8a03c50a862"
+        "2c39be5c-c11e-46d0-bcb4-552f2072d19f"
       ]
     }
   }
