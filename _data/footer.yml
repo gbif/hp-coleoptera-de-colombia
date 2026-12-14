@@ -16,7 +16,7 @@ columns:
 
   - name: Contáctenos
     description: | # Can be Markdown
-      Si desea obtener mayor información sobre nosotros o nuestros proyectos, no dude en contactarnos: ColeopCol@gmail.com.`
+      Si desea obtener mayor información sobre nosotros o nuestros proyectos, no dude en contactarnos: ColeopCol@gmail.com.
       * Colombia
     connectIcons: true # Show social icons (defined in _config.yml)
 
