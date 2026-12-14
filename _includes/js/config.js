@@ -138,7 +138,7 @@ var siteConfig = {
       // search filters have the format {field: [values]}
       displayOnNHCPortal: true,
       country: "CO",
-      taxonKey: H6,
+      taxonKey: "H6",
       active: true
 
     },
