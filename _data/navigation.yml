@@ -2,29 +2,70 @@
 # You should create one of these files for each language you support. E.g. /_data/es/navigation.yml for the spanish version of the menu
 # Links listed below will be included in your site's navbar (navigation at the top)
 
-- text: Data
-  menu: 
-  - text: Occurrences
+- text: Datos
+  menu:
+  - text: Registros biológicos
     href: /occurrence/search
-  - text: Datasets
+  - text: Conjuntos de datos
     href: /dataset/search
-  - text: Collections
+  - text: Colecciones
     href: /collection/search
-  - text: Literature
+  - text: Seguimiento de literatura
     href: /literature/search
-- text: Links
-  menu: # Dropdown menu (one level deep only)
-  - text: Base theme demo
-    href: https://hp-base-theme.gbif-staging.org/
-  - text: Other sites using the theme
-    href: https://github.com/gbif/?q=hp-&type=all&language=&sort=
-  - text: "---" # Divider to separate blocks of menu items (at least 3 "-")
-  - text: "Docs" # Title for block of menu items
-  - text: Jekyll documentation
-    href: https://jekyllrb.com/docs/pages/
-  - text: Markdown tutorial
-    href: https://guides.github.com/features/mastering-markdown/
-  - text: YAML tutorial
-    href: https://dev.to/paulasantamaria/introduction-to-yaml-125f
-- text: News
+  - text: "---"
+  - text: "Listados"
+  - text: Listados
+    href: /listados/
+  - text: Bases de datos
+    href: /listados/bases-de-datos/
+
+- text: Grupos taxonómicos
+  menu:
+  - text: Carabidae
+    href: /grupos/carabidae/
+  - text: Cerambycidae
+    href: /grupos/cerambycidae/
+  - text: Coccinellidae
+    href: /grupos/coccinellidae/
+  - text: Curculionidae
+    href: /grupos/curculionidae/
+  - text: Disteniidae
+    href: /grupos/disteniidae/
+  - text: Elmidae
+    href: /grupos/elmidae/
+  - text: Hydrophilidae
+    href: /grupos/hydrophilidae/
+  - text: Passalidae
+    href: /grupos/passalidae/
+  - text: Scarabaeoidea
+    href: /grupos/scarabaeoidea/
+  - text: Staphylinidae
+    href: /grupos/staphylinidae/
+  - text: "---"
+  - text: Otros grupos
+    href: /grupos/otros/
+
+- text: Generalidades
+  menu:
+  - text: Métodos de colecta y preservación
+    href: /generalidades/metodos/
+  - text: Morfología
+    href: /generalidades/morfologia/
+  - text: "---"
+  - text: "Recursos"
+  - text: Publicaciones
+    href: /publicaciones/
+  - text: Recursos
+    href: /recursos/
+
+- text: Proyecto
+  menu:
+  - text: Historia
+    href: /historia/
+  - text: Colecciones
+    href: /colecciones/
+  - text: Directorio
+    href: /directorio/
+
+- text: Novedades
   href: /news/
