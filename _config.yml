@@ -77,6 +77,16 @@ updateTranslationMenuOnWidgetEvents: true # Notice that this feature requires ur
 # Excluded items can be processed by explicitly listing the directories or
 # their entries' file path in the `include:` list.
 #
+
+# be aware that COL ids are unstable https://github.com/CatalogueOfLife/backend/issues/980 - so this might not work tomorrow.
+col:
+  gbifDatasetKey: f7053f73-74fb-4c9f-ab63-de28c61140c2
+  version: "1" # Catalogue of Life have changed their API. They recommend subscribing to their mailing list to be notified when they have breaking changes.
+  catalogueKey: "5589" #WCVP Fabaceae dataset
+  defaultTaxonKey: "xB"
+  #catalogueKey: "2232" entire WCVP dataset
+  #defaultTaxonKey: "x4VX" # This value have been observed to change over time, this value goes with catalogueKey = 2232
+
 exclude:
   - .sass-cache/
   - .jekyll-cache/
