@@ -24,14 +24,17 @@ var siteConfig = {
     },
     {
       "id": "literatureSearch"
-    }
+    },
+  { "id": "collectionSearch" },
+  { "id": "collectionKey" }
   ],
   "disableInlineTableFilterButtons": false,
   "availableCatalogues": [
     // TODO: you should remove types you do not want to use
     "OCCURRENCE",
     "DATASET",
-    "LITERATURE"
+    "LITERATURE",
+    "COLLECTION"
   ],
   "dataHeader": {
     "enableApiPopup": false,
