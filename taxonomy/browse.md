@@ -1,15 +1,17 @@
 ---
 layout: documentation
 sideNavigation: sidenav.taxonomy
-title: Browse
+title: Explorar
 permalink: /taxonomy/browse
-description: Browse the checklist of Fabaceae
+description: Explorar la lista de Coleoptera de Colombia
 klass: fullwidth
 lang-ref: species-browse
 ---
 
+
 Tendriamos que crear una lista de todas las especies para que fuera como la que tienen en https://www.legumedata.org/taxonomy/browse 
 You can download the latest version of the WCVP-Fabaceae list in .txt (with DarwinCore fields) from the [Catalogue of Life ChecklistBank](https://data.catalogueoflife.org/dataset/2304/about) and in Word format [here](/media/WCVP_Fabaceae_checklist_May_2022.docx).
+
 
 
 <!--react and gbif component-->
@@ -33,7 +35,7 @@ class Tree extends React.Component {
           catalogueKey: '{{site.col.catalogueKey}}',
           pathToTree: '/taxonomy/browse',
           pathToSearch: '/taxonomy/search',
-          pathToTaxon: '/taxonomy/taxon/',
+          pathToTaxon: '/taxonomy/taxon?id=', // IDs go in ?id= because they contain / and ?
           defaultTaxonKey: '{{site.col.defaultTaxonKey}}',
           citation: 'top'
         }
