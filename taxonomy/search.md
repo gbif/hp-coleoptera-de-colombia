@@ -29,7 +29,7 @@ class Search extends React.Component {
           catalogueKey: '{{site.col.catalogueKey}}',
           pathToTree: '/taxonomy/browse',
           pathToSearch: '/taxonomy/search',
-          pathToTaxon: '/taxonomy/taxon/',
+          pathToTaxon: '/taxonomy/taxon?id=', // IDs go in ?id= because they contain / and ?
           defaultTaxonKey: '{{site.col.defaultTaxonKey}}',
           citation: 'top' 
         }
