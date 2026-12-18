@@ -14,6 +14,7 @@ You can download the latest version of the WCVP-Fabaceae list in .txt (with Darw
 
 Info para los proyectos: https://docs.gbif.org/course-checklistbank-project/en/creating-a-new-project.html
 
+Los listados de ColeopCol están todos juntos bajo el publicadore en CoL: https://www.checklistbank.org/dataset/315192/publisher/2c39be5c-c11e-46d0-bcb4-552f2072d19f
 
 <!--react and gbif component-->
 <script src="https://unpkg.com/react@16/umd/react.production.min.js"></script>
