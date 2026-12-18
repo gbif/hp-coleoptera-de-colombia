@@ -4,18 +4,16 @@ layout: home
 title: Coleoptera de Colombia
 description: Un esfuerzo conjunto recopilando y difundiendo información sobre el orden Coleoptera en Colombia
 background: /assets/images/placeholders/testImagerMain.jpg
-imageLicense: Cyrtonota textilis (Boheman, 1850) observed in Colombia by EstebanMH (licensed under CC BY 4.0)
+imageLicense: Cyrtonota textilis (Boheman, 1850) observed in Colombia by [EstebanMH](https://www.gbif.org/occurrence/5903734195) (licensed under CC BY 4.0)
 height: 70vh
 cta:
-  - text: Occurrences
+  - text: Registros biológicos
     href: /occurrence/search
     isPrimary: true # this will break as it is illegal yaml
-  - text: Datasets
+  - text: Conjuntos de datos
     href: /dataset/search
 permalink: /
 ---
-
-Edit `/home.md` to change the text.
 
 *COLEOPTERA DE COLOMBIA* es una iniciativa impulsada por varias personas, vinculadas a diferentes instituciones, que vienen desarrollando investigaciones en diferentes áreas temáticas y grupos taxonómicos en Coleoptera en Colombia. 
 
