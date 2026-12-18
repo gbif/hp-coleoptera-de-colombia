@@ -13,9 +13,11 @@
   - text: Seguimiento de literatura
     href: /literature/search
   - text: "---"
-  - text: "Listados"
-  - text: Listados
-    href: /listados/
+  - text: "Taxonomia"
+  - text: Buscar
+    href: /taxonomy/browse
+  - text: Búsqueda avanzada
+    href: /taxonomy/search
   - text: Bases de datos
     href: /listados/bases-de-datos/
 
