@@ -132,20 +132,14 @@ var siteConfig = {
       "zoom": 7.9662
     }
   },
-  "collection": {
-    excludedFilters: ['country', 'active'],
-    // highlightedFilters: ['q', 'type', 'publishingOrg', 'license'],
-    // defaultTableColumns: ['title', 'description', 'publisher', 'type', 'occurrenceCount', 'literatureCount'],
-    scope: {
-      // TODO: you should add a scope here if you need search to be limited to a subset
-      // search filters have the format {field: [values]}
-      displayOnNHCPortal: true,
-      country: "CO",
-      taxonKey: "H6",
-      active: true
-
-    },
+  
+"collectionSearch": {
+  excludedFilters: ['country', 'taxonKey'],
+  scope: {
+    country: ['CO'],
+    taxonKey: ['H6']
   },
+},
   
 "datasetSearch": {
   excludedFilters: ['publishingCountry', 'networkKey', 'projectId', 'hostingOrg', 'publishingOrg'],
