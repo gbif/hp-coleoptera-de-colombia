@@ -143,20 +143,16 @@ var siteConfig = {
 
     },
   },
-  "datasetSearch": {
-    excludedFilters: ['publishingCountry', 'networkKey', 'projectId', 'hostingOrg'],
-    highlightedFilters: ['q', 'type', 'publishingOrg', 'license'],
-    scope: {
-      // TODO: you should add a scope here if you need search to be limited to a subset
-      // search filters have the format {field: [values]}
-      type: ['OCCURRENCE', 'CHECKLIST'],
-      "key": "publishingOrganizationKey",
-      "values": [
-        "2c39be5c-c11e-46d0-bcb4-552f2072d19f"
-      ]
-      
-    },
+  
+"datasetSearch": {
+  excludedFilters: ['publishingCountry', 'networkKey', 'projectId', 'hostingOrg', 'publishingOrg'],
+  highlightedFilters: ['q', 'type', 'license'],
+  scope: {
+    type: ['OCCURRENCE', 'CHECKLIST'],
+    publishingOrg: ['2c39be5c-c11e-46d0-bcb4-552f2072d19f']
   },
+},
+  
   "publisherSearch": {},
   "literatureSearch": {
     "scope": {
