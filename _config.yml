@@ -50,8 +50,8 @@ remote_theme: gbif/jekyll-hp-base-theme
 
 algae:
   rootLang: en
-  # latestPostLimit: 2
-  # logo: /assets/images/fungi.svg  # Logo in navbar, will be displayed with 28px height
+  latestPostLimit: 3
+  logo: /favicon/favicon.svg  # Logo in navbar, will be displayed with 28px height
   # logoAndTitle: false           # include the title next to the logo
   archive_permalink: /news/       # Permalink of page using archive.html layout, required when using post categories
   style:
@@ -119,92 +119,3 @@ defaults:
       layout: "post"
       permalink: "/es/post/:year/:slug/"   # Use /es/post/yyyy/{filename}/ as permalink for all posts
       lang: es # And have the default language in that folder be spanish
-  
-  - scope:
-      path: "fr/"
-    values:
-      lang: fr
-  - scope:
-      path: "_posts/fr"
-    values:
-      layout: "post"
-      permalink: "/fr/post/:year/:slug/"
-      lang: fr
-
-  - scope:
-      path: "ar/"
-    values:
-      lang: ar
-  - scope:
-      path: "_posts/ar"
-    values:
-      layout: "post"
-      permalink: "/ar/post/:year/:slug/"
-      lang: ar
-  
-  - scope:
-      path: "ja/"
-    values:
-      lang: ja
-  - scope:
-      path: "_posts/ja"
-    values:
-      layout: "post"
-      permalink: "/ja/post/:year/:slug/"
-      lang: ja
-
-  - scope:
-      path: "ru/"
-    values:
-      lang: ru
-  - scope:
-      path: "_posts/ru"
-    values:
-      layout: "post"
-      permalink: "/ru/post/:year/:slug/"
-      lang: ru
-
-  - scope:
-      path: "zh/"
-    values:
-      lang: zh
-  - scope:
-      path: "_posts/zh"
-    values:
-      layout: "post"
-      permalink: "/zh/post/:year/:slug/"
-      lang: zh
-
-      
-  - scope:
-      path: "zh-tw/"
-    values:
-      lang: zh-tw
-  - scope:
-      path: "_posts/zh-tw"
-    values:
-      layout: "post"
-      permalink: "/zh-tw/post/:year/:slug/"
-      lang: zh-tw
-
-  - scope:
-      path: "it/"
-    values:
-      lang: it
-  - scope:
-      path: "_posts/it"
-    values:
-      layout: "post"
-      permalink: "/it/post/:year/:slug/"
-      lang: it
-
-  - scope:
-      path: "da/"
-    values:
-      lang: da
-  - scope:
-      path: "_posts/da"
-    values:
-      layout: "post"
-      permalink: "/da/post/:year/:slug/"
-      lang: da
