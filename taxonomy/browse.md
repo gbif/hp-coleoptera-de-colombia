@@ -9,9 +9,10 @@ lang-ref: species-browse
 ---
 
 
-Tendriamos que crear una lista de todas las especies para que fuera como la que tienen en https://www.legumedata.org/taxonomy/browse 
+Tendriamos que crear un proyecto con todas las listas de todas las especies para que fuera como la que tienen en https://www.legumedata.org/taxonomy/browse 
 You can download the latest version of the WCVP-Fabaceae list in .txt (with DarwinCore fields) from the [Catalogue of Life ChecklistBank](https://data.catalogueoflife.org/dataset/2304/about) and in Word format [here](/media/WCVP_Fabaceae_checklist_May_2022.docx).
 
+Info para los proyectos: https://docs.gbif.org/course-checklistbank-project/en/creating-a-new-project.html
 
 
 <!--react and gbif component-->
