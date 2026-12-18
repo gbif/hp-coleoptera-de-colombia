@@ -1,9 +1,9 @@
 ---
 title:  "Antecedentes"
-date:   2020-10-10 15:20:00 +0100
+date:   2020-10-10
 categories: ["Historia", "ColeopCol"]
-lang-ref: for authors
 background: /assets/images/noticias_eventos/post202010_imagen1.png
+
 ---
 
 La iniciativa de Coleoptera de Colombia se origina durante el desarrollo del "III Simposio Colombiano de Coleopterología", en el marco del "V Congreso Colombiano de Zoología" en 2018. 
