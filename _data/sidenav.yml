@@ -1,0 +1,6 @@
+taxonomy:
+- content:
+  - title: Explorar
+    path: /taxonomy/browse
+  - title: Búsqueda avanzada
+    path: /taxonomy/search
