@@ -1,1 +1,24 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/CatalogueOfLife/portal-components@{{site.col.version}}/umd/main.css">
+{% if site.col.api and page.url contains '/taxonomy/' %}
+<!-- Read the checklist from another ChecklistBank server (set in col.api), e.g. the test environment.
+     Only on the /taxonomy/ pages: the dataset pages always use the live ChecklistBank. -->
+<script>
+  (function () {
+    var from = 'https://api.checklistbank.org/';
+    var to = '{{site.col.api}}';
+    var open = XMLHttpRequest.prototype.open;
+    XMLHttpRequest.prototype.open = function (method, url) {
+      var args = Array.prototype.slice.call(arguments);
+      if (String(url).indexOf(from) === 0) args[1] = to + String(url).substring(from.length);
+      return open.apply(this, args);
+    };
+    var originalFetch = window.fetch;
+    window.fetch = function (url, options) {
+      if (typeof url === 'string' && url.indexOf(from) === 0) url = to + url.substring(from.length);
+      return originalFetch.call(window, url, options);
+    };
+  })();
+</script>
+{% endif %}
+<!-- Extension data (species profile, distribution, types...) on the taxon pages of every checklist -->
+<script defer src="{{ '/assets/js/checklist-extensions.js' | relative_url }}?v={{ site.time | date:'%s' }}"></script>
