@@ -2,8 +2,8 @@
 layout: heroImage
 title: Directorio
 description: Personas que hacen parte de la comunidad Coleoptera de Colombia (ColeopCol).
-background: /assets/images/placeholders/testImagerMain.jpg
-imageLicense: Cyrtonota textilis (Boheman, 1850) observed in Colombia by [EstebanMH](https://www.gbif.org/occurrence/5903734195) (licensed under CC BY 4.0)
+background: /assets/images/placeholders/5216669757.jpg
+imageLicense: Astylus coeruleotinctus observed in Colombia [EstebanMH](https://www.gbif.org/occurrence/5216669757) (licensed under CC BY 4.0)
 permalink: /directorio/
 height: 41vh
 ---
